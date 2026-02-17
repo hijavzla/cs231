@@ -1,2 +1,1 @@
-# cs231
-GWC CS231 (python 2)
+python 1 and python 2 courses fall 2025 - spring 2026
